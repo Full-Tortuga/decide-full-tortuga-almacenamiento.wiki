@@ -24,9 +24,9 @@
 ## Indicadores del proyecto
 | Miembro  | Horas | Commits | LoC | Test | Issues | Incremento
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [Castroviejo Naranjo, Daniel](https://github.com/dancasnar1)  | 1-10  | XX | XX | XX | ZZ | Se ha implementado la funcionalidad que permite realizar la edición de un voto ya realizado por un usuario y se completó la tarea de la generación automática de backups.|
+| [Castroviejo Naranjo, Daniel](https://github.com/dancasnar1)  | 1-10  | XX | XX | XX | ZZ | Se ha implementado la funcionalidad que permite realizar la edición de un voto ya realizado por un usuario y se completó la tarea de la generación automática de backups. Se intento implementar un aviso de edición de voto en caso de modificar un voto previamente registrado, pero por problemas de incompatibilidades se tuvo que abandonar dicha funcionalidad.|
 | [Martínez Fernández, Javier](https://github.com/Javitoox)  | 1-10  |  XX | XX | XX | ZZ | sds|
-| [Muñoz España, Manuel](https://github.com/manmunesp12)  | 1-10  | XX | XX | XX | ZZ | Se ha implementado la funcionalidad que permite realizar la edición de un voto ya realizado por un usuario y se completó la tarea de la generación automática de backups.|
+| [Muñoz España, Manuel](https://github.com/manmunesp12)  | 1-10  | XX | XX | XX | ZZ | Se ha implementado la funcionalidad que permite realizar la edición de un voto ya realizado por un usuario y se completó la tarea de la generación automática de backups. Se intento implementar un aviso de edición de voto en caso de modificar un voto previamente registrado, pero por problemas de incompatibilidades se tuvo que abandonar dicha funcionalidad|
 | [Muñoz Heredia, Daniel](https://github.com/NoSoyDani)  | 1-10  | XX | XX | XX | ZZ | XX |
 | [Vilariño Mayo, Javier](https://github.com/javivm17)  | 1-10  | XX | XX | XX | ZZ | Se ha realizado la migración de la base de datos a MongoDB, se implementó la posibilidad de generar copias de seguridad de la base datos creada y se implementó el frontend de dicha funcionalidad. Se realizó el frontend correspondiente para la posibilidad de generar una copia de seguridad.|
 | [Yugsi Yugsi, Evelyn Gisele](https://github.com/eveyugyug)  | 1-10  | XX | XX | XX | ZZ | Se ha realizado la migración de la base de datos a MongoDB, se implementó la posibilidad de generar copias de seguridad de la base datos creada y se implementó el frontend de dicha funcionalidad. Se realizó la parte de backend correspondiente para poder restaurar una copia de seguridad ya existente.|
@@ -46,8 +46,11 @@ El equipo decide-full-tortuga-almacenamiento usó como base las [propuestas de m
 Se realizó la tarea de migración de la base de datos de la aplicación a una no relacional, en un principio se intentó realizar dicha migración a una base de datos distribuida, Cassandra. Sin embargo, tras encontrarnos con muchos problemas en dicha migración y debido al escaso tiempo del que disponemos durante el cuatrimestre, finalmente se realizó la migración a MongoDB satisfactoriamente, solucionando antes los problemas encontrados en dicha migración referentes a los tests ya existentes y a la visualización del recuento de votos.
 
 #### Edición de un voto realizado
+Para la realización de esta tarea se han mantenido las comprobaciones correspondientes que permiten votar en una encuesta, a continuación se ha realizado una consulta para obtener el voto de la base de datos en caso de haber votado previamente, en caso de existir se elimina dicho voto y se guarda el nuevo voto, y en caso de no existir un voto previo se guardará directamente el voto.
+
 #### Copias de seguridad
 Para dar la posibilidad a los usuarios de volver hacia una copia de seguridad existente, se ha hecho uso de los comandos que proporciona MongoDB para ello. Para poder integrar esta funcionalidad al panel de administración realizado con React, se han definido diferentes end-points en la API de decide para de esta forma poder realizar las llamadas correspondientes a los métodos necesarios desde la interfaz de la aplicación.
+
 ### Visión global del proceso de desarrollo
 ### Entorno de desarrollo
 ### Ejercicio de propuesta de cambio
