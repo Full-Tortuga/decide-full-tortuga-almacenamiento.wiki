@@ -43,9 +43,11 @@
 El equipo decide-full-tortuga-almacenamiento usó como base las [propuestas de mejora](https://github.com/EGCETSII/decide/blob/master/doc/issues.md#almacenamiento-de-votos-cifrados) expuestas en el documento publicado en el repositorio de Decide de la asignatura. A continuación se detallan las distintas funcionalidades realizadas:
 #### Panel de administración
 #### Migración de la base de datos de la aplicación
+Se realizó la tarea de migración de la base de datos de la aplicación a una no relacional, en un principio se intentó realizar dicha migración a una base de datos distribuida, Cassandra. Sin embargo, tras encontrarnos con muchos problemas en dicha migración y debido al escaso tiempo del que disponemos durante el cuatrimestre, finalmente se realizó la migración a MongoDB satisfactoriamente, solucionando antes los problemas encontrados en dicha migración referentes a los tests ya existentes y a la visualización del recuento de votos.
+
 #### Edición de un voto realizado
 #### Copias de seguridad
-
+Para dar la posibilidad a los usuarios de volver hacia una copia de seguridad existente, se ha hecho uso de los comandos que proporciona MongoDB para ello. Para poder integrar esta funcionalidad al panel de administración realizado con React, se han definido diferentes end-points en la API de decide para de esta forma poder realizar las llamadas correspondientes a los métodos necesarios desde la interfaz de la aplicación.
 ### Visión global del proceso de desarrollo
 ### Entorno de desarrollo
 ### Ejercicio de propuesta de cambio
