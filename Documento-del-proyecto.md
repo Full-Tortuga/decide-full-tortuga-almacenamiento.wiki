@@ -63,5 +63,7 @@ En nuestro equipo de trabajo hemos usado 3 sistemas operativos que comentaremos 
 2. Para la instalación de decide hay que seguir los pasos de la práctica 1. 
 3. Para instalar la base de datos de MongoDB hay que seguir el siguiente enlace que se encuentra en el README del proyecto: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/.
 4. Para la instalación de Node.js para usar el panel de control se accederá a la carpeta dentro del proyecto con nombre decide_panel y se usará el comando npm install para instalar todas las dependecias.
+#### Mac
+#### Windows
 ### Ejercicio de propuesta de cambio
 ### Conclusiones y trabajo futuro
