@@ -51,6 +51,9 @@ Para la realización de esta tarea se han mantenido las comprobaciones correspon
 #### Copias de seguridad
 Para dar la posibilidad a los usuarios de volver hacia una copia de seguridad existente, se ha hecho uso de los comandos que proporciona MongoDB para ello. Para poder integrar esta funcionalidad al panel de administración realizado con React, se han definido diferentes end-points en la API de decide para de esta forma poder realizar las llamadas correspondientes a los métodos necesarios desde la interfaz de la aplicación.
 
+#### Ventana de aviso de edición de voto (No implementado en main)
+Para que el usuario pudiera saber si ya ha votado en una votación, se realizó la implementación de una ventana de aviso que avisaba de que ese usuario ya había votado en esa votación y si quería que su nueva votación era la que el usuario deseaba votar. Esta funcionalidad se implentó mediante la librería Tkinter en un principio, pero debido a incompatibilidades con los otros sistemas de los miembros del grupo que no usaban Linux, realizamos la misma funcionalidad mediante la librería Easygui, a pesar del cambio de librería seguían los problemas de incompatibilidades. Debido a las incompatibilidades, se abortó la implementación de esta funcionalidad aunque, en sistemas Linux funciona sin ningún tipo de problema.
+
 ### Visión global del proceso de desarrollo
 ### Entorno de desarrollo
 ### Ejercicio de propuesta de cambio
