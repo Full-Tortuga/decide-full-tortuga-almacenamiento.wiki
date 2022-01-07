@@ -57,7 +57,7 @@ Para que el usuario pudiera saber si ya ha votado en una votación, se realizó 
 ### Visión global del proceso de desarrollo
 ### Entorno de desarrollo
 En nuestro equipo de trabajo hemos usado 3 sistemas operativos que comentaremos a continuación:
-# Linux
+#### Linux
 3 miembros del equipo han usado el Sistema Operativo Linux con versión 20.04, 2 de ellos realizaron una partición de su disco duro reservada para este Sistema Operativo mientras que, el miembro restante instaló este sistema operativo en un disco duro externo. A continuación, describiremos cómo instalar los sistemas y subsistemas correspondientes:
 1. Para instalar el sistema basta con utilizar el iso correspondiente de linux e instalarlo. 
 2. Para la instalación de decide hay que seguir los pasos de la práctica 1. 
