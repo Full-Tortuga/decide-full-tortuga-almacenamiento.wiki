@@ -28,8 +28,8 @@ Total de tiempo empleado en reuniones virtuales: 20 horas
 - Javier Martínez Fernández 
 
 ## Acuerdos de las actas:  
-Acuerdo 2021-01-01: Se ha realizado la configuración inicial necesaria para el funcionamiento del proyecto. 
-Acuerdo 2021-01-02: Se ha decidido la estrategia de ramificación que se utilizará a lo largo del proyecto. 
+- Acuerdo 2021-01-01: Se ha realizado la configuración inicial necesaria para el funcionamiento del proyecto. 
+- Acuerdo 2021-01-02: Se ha decidido la estrategia de ramificación que se utilizará a lo largo del proyecto. 
 
 # 2. Acta 2021-02 
 
@@ -42,7 +42,7 @@ Acuerdo 2021-01-02: Se ha decidido la estrategia de ramificación que se utiliza
 - Javier Martínez Fernández 
 
 ## Acuerdos de las actas: 
-Acuerdo 2021-02-01: Se ha realizado la integración de la funcionalidad de la rama feature/1-config_react en la rama main. 
+- Acuerdo 2021-02-01: Se ha realizado la integración de la funcionalidad de la rama feature/1-config_react en la rama main. 
 
 # 3. Acta 2021-03 
 
@@ -55,7 +55,7 @@ Acuerdo 2021-02-01: Se ha realizado la integración de la funcionalidad de la ra
 - Javier Martínez Fernández 
 
 ## Acuerdos de las actas: 
-Acuerdo 2021-03-01: Se ha realizado la integración de la funcionalidad de la rama feature/5-migracion_mongodb en la rama main. 
+- Acuerdo 2021-03-01: Se ha realizado la integración de la funcionalidad de la rama feature/5-migracion_mongodb en la rama main. 
 
 # 4. Acta 2021-04 
 
@@ -67,7 +67,7 @@ Acuerdo 2021-03-01: Se ha realizado la integración de la funcionalidad de la ra
 - Manuel Muñoz España  
 
 ## Acuerdos de las actas: 
-Acuerdo 2021-04-01: Se ha realizado la integración del repositorio decide-full-tortuga-almacenamiento con el principal. 
+- Acuerdo 2021-04-01: Se ha realizado la integración del repositorio decide-full-tortuga-almacenamiento con el principal. 
 
 # 5. Acta 2021-05 
 
@@ -80,8 +80,8 @@ Acuerdo 2021-04-01: Se ha realizado la integración del repositorio decide-full-
 - Javier Martínez Fernández 
 
 ## Acuerdos de las actas: 
-Acuerdo 2021-05-01: Surgió un problema con el mergeo de la rama feature/12-aviso_modificacion_voto, la rama pasó otra vez a in progress. 
-Acuerdo 2021-05-02: Se decidió crear una incidencia relacionada con el problema encontrado con esta rama. 
+- Acuerdo 2021-05-01: Surgió un problema con el mergeo de la rama feature/12-aviso_modificacion_voto, la rama pasó otra vez a in progress. 
+- Acuerdo 2021-05-02: Se decidió crear una incidencia relacionada con el problema encontrado con esta rama. 
 
 # 6. Acta 2021-06 
 
@@ -94,7 +94,7 @@ Acuerdo 2021-05-02: Se decidió crear una incidencia relacionada con el problema
 - Javier Martínez Fernández 
 
 ## Acuerdos de las actas: 
-Acuerdo 2021-06-01: Se ha añadido al panel de control de creación y restauración, rama feature/14-scrip_creacion_backups, rama feature/16-interfaz_crear_backup y rama feature/18-restaurar_backup.    
+- Acuerdo 2021-06-01: Se ha añadido al panel de control de creación y restauración, rama feature/14-scrip_creacion_backups, rama feature/16-interfaz_crear_backup y rama feature/18-restaurar_backup.    
 
 # 7. Acta 2021-07 
 
@@ -107,7 +107,7 @@ Acuerdo 2021-06-01: Se ha añadido al panel de control de creación y restauraci
 - Javier Martínez Fernández 
 
 ## Acuerdos de las actas: 
-Acuerdo 2021-07-01: Se ha añadido la plantilla para la realización de commits. 
+- Acuerdo 2021-07-01: Se ha añadido la plantilla para la realización de commits. 
 
 # 8. Acta 2021-08 
 
@@ -120,4 +120,4 @@ Acuerdo 2021-07-01: Se ha añadido la plantilla para la realización de commits.
 - Javier Martínez Fernández 
 
 ## Acuerdos de las actas: 
-Acuerdo 2021-08-01: Se ha añadido el panel de votaciones, rama feature/8-votaciones_panel. 
+- Acuerdo 2021-08-01: Se ha añadido el panel de votaciones, rama feature/8-votaciones_panel. 
