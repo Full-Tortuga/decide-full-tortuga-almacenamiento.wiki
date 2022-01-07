@@ -11,11 +11,11 @@
 - Yugsi Yugsi, Evelyn Gisele
  
 ## Resumen de total de reuniones empleadas en el equipo:  
-Total de reuniones: 8 >
-Total de reuniones presenciales: 0 >
-Total de reuniones virtuales: 8 >
-Total de tiempo empleado en reuniones presenciales: 0 horas >
-Total de tiempo empleado en reuniones virtuales: 20 horas >
+Total de reuniones: 8 <br />
+Total de reuniones presenciales: 0 <br />
+Total de reuniones virtuales: 8 <br />
+Total de tiempo empleado en reuniones presenciales: 0 horas <br />
+Total de tiempo empleado en reuniones virtuales: 20 horas <br />
  
 # ​1. Acta 2021-01 
 
