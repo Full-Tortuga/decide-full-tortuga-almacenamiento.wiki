@@ -76,6 +76,38 @@ En nuestro equipo de trabajo hemos usado 3 sistemas operativos que comentaremos 
 #### Mac
 #### Windows
 ### Ejercicio de propuesta de cambio
+Tras finalizar el apartado de Visión global del proceso de desarrollo se realizará lo siguiente:
+
+Ahora se procede a clonar el repositorio del proyecto utilizando el comado:
+git clone url del respositorio.
+
+Una vez clonado el repositorio debemos crear el entorno para la instalación de las dependencias del proyecto:
+python3 -m venv <nombre del entorno>
+
+Para acceder al entorno se usa el comado:
+source <nombre el entorno>/bin/activate
+
+Una vez estamos en el entorno debemos entrar en la carpeta del proyecto clonado, tras entrar debemos y ejecutar el comando para instalar todas las dependencias del proyecto:
+pip install -r requeriments.txt
+
+A continuación entramos en la carpeta de decide y configuramos las base de datos utilizando la guia https://docs.mongodb.com/manual/tutorial/
+Una vez configurada la base de datos realizamos las migraciones con los comandos:
+./manage.py makemigrations y ./manage.py migrate
+
+A continuación se introduce un super usuario con correspondiente a la base de datos:
+./manage createsuperuser 
+
+A continuación se arranca el servidor mediante el comando:
+./manage.py runserver
+
+Cuando el proyecto esté corriendo, paralelamente se deberá acceder a la carpeta decide_panel e instalaremos Node mediante el siguiente comando:
+npm install
+
+Una vez instalado se deberá arrancar mediante el siguiente comando:
+npm start
+
+Automáticamente se nos abrirá el navegador donde accederemos al panel de control, una vez aquí nos iremos a la vista llamada Backups y veremos que se genera una copia de seguridad a la hora que indiquemos y a su lado aparecerá la hora en tiempo real. Podremos cambiar la hora en la que se generará esta copia de seguridad en el archivo Backups.js situado en la carpeta decide_panel/src/components. Cuando se alcance la hora marcada para generar la copia de seguridad aparecerá un mensaje por pantalla indicando la correcta generación de la copia de seguridad.
+
 ### Conclusiones y trabajo futuro
 · En este trabajo hemos aprendido a adaptarnos a un entorno de trabajo nuevo formando un proyecto grupal más amplio subdividido en 4 equipos de 6 personas con un framework nuevo para todos que es Django. Debido a un trabajo grupal con más miembros, hemos aprendido a subdividirnos mejor las tareas y a mejorar la comunicación aunque, este último punto puede mejorarse ya que, en algunas ocasiones han surgido problemas de discrepacias entre miembros de distintos subequipos.
 
