@@ -15,7 +15,7 @@
 | [Yugsi Yugsi, Evelyn Gisele](https://github.com/eveyugyug)  | 1-10  |
 
 # Enlaces de interés
-- Repositorio general: [Full-Trotuga](https://github.com/Full-Tortuga)
+- Repositorio general: [Full-Tortuga](https://github.com/Full-Tortuga)
 - [Repositorio del código](https://github.com/Full-Tortuga/decide-full-tortuga-almacenamiento)
 - Sistema desplegado:
    - [Backend de la aplicación](https://decide-full-tortuga-4.herokuapp.com/)
