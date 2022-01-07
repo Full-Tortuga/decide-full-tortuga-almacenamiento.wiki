@@ -1,6 +1,6 @@
 # DIARIO DEL EQUIPO decide-full-tortuga-4 
 ### Asignatura: Evolución y gestión de la configuración 
-### Curso:2021/2022
+### Curso: 2021/2022
 
 ## Miembros: 
 - Castroviejo Naranjo, Daniel 
