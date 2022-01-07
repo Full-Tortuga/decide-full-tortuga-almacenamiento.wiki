@@ -68,5 +68,7 @@ En nuestro equipo de trabajo hemos usado 3 sistemas operativos que comentaremos 
 ### Ejercicio de propuesta de cambio
 ### Conclusiones y trabajo futuro
 · En este trabajo hemos aprendido a adaptarnos a un entorno de trabajo nuevo formando un proyecto grupal más amplio subdividido en 4 equipos de 6 personas con un framework nuevo para todos que es Django. Debido a un trabajo grupal con más miembros, hemos aprendido a subdividirnos mejor las tareas y a mejorar la comunicación aunque, este último punto puede mejorarse ya que, en algunas ocasiones han surgido problemas de discrepacias entre miembros de distintos subequipos.
+
 · Algunos aspectos a mejorar a parte de la comunicación se trata de las horas a las que se realizaban las reuniones de nuestro equipo ya que, se realizaban a las 23:00 normalmente y es una hora en la que los miembros puede que no estén del todo operativos y, por último, revisar las pull request con mayor rapidez.
+
 · Las mejoras para cursos siguientes son: implementar botones en la vista de Votings para que las votaciones se empiecen, paren y resuman al clickar sólo una vez en vez de seleccionarlas y luego seleccionar qué opción de las 3 comentadas hacer.
