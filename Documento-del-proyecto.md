@@ -24,13 +24,26 @@
 ## Indicadores del proyecto
 | Miembro  | Horas | Commits | LoC | Test | Issues | Incremento
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [Castroviejo Naranjo, Daniel](https://github.com/dancasnar1)  | 1-10  | XX | XX | XX | ZZ | Se ha implementado la funcionalidad que permite realizar la edición de un voto ya realizado por un usuario y se completó la tarea de la generación automática de backups. Se intento implementar un aviso de edición de voto en caso de modificar un voto previamente registrado, pero por problemas de incompatibilidades se tuvo que abandonar dicha funcionalidad.|
-| [Martínez Fernández, Javier](https://github.com/Javitoox)  | 1-10  |  XX | XX | XX | ZZ | sds|
-| [Muñoz España, Manuel](https://github.com/manmunesp12)  | 1-10  | XX | XX | XX | ZZ | Se ha implementado la funcionalidad que permite realizar la edición de un voto ya realizado por un usuario y se completó la tarea de la generación automática de backups. Se intento implementar un aviso de edición de voto en caso de modificar un voto previamente registrado, pero por problemas de incompatibilidades se tuvo que abandonar dicha funcionalidad|
-| [Muñoz Heredia, Daniel](https://github.com/NoSoyDani)  | 1-10  | XX | XX | XX | ZZ | Se ha implementado la funcionalidad que permite en la sección 'Votos' del panel de administración consultar todas las votaciones en tiempo real, así como, visualizar su resultado en caso de que ya se haya realizado el tally de la misma, dicha funcionalidad ha requerido la adición de una nueva consulta en la API. Por otro lado, se ha realizado un gráfico de tipo tarta que permite ver la proporción de los votos de una votación, dicha funcionalidad se encuentra en la rama 10, a espera de incluirse en la rama main. |
-| [Vilariño Mayo, Javier](https://github.com/javivm17)  | 1-10  | XX | XX | XX | ZZ | Se ha realizado la migración de la base de datos a MongoDB, se implementó la posibilidad de generar copias de seguridad de la base datos creada y se implementó el frontend de dicha funcionalidad. Se realizó el frontend correspondiente para la posibilidad de generar una copia de seguridad.|
-| [Yugsi Yugsi, Evelyn Gisele](https://github.com/eveyugyug)  | 1-10  | XX | XX | XX | ZZ | Se ha realizado la migración de la base de datos a MongoDB, se implementó la posibilidad de generar copias de seguridad de la base datos creada y se implementó el frontend de dicha funcionalidad. Se realizó la parte de backend correspondiente para poder restaurar una copia de seguridad ya existente.|
-| **TOTAL**  | 1-10  | XX | XX | XX | ZZ | XX |
+| [Castroviejo Naranjo, Daniel](https://github.com/dancasnar1)  | 1-10  | 13 | loc| XX | [14](https://github.com/Full-Tortuga/decide-full-tortuga-almacenamiento/projects/1?card_filter_query=assignee%3Adancasnar1)| Se ha implementado la funcionalidad que permite realizar la edición de un voto ya realizado por un usuario y se completó la tarea de la generación automática de backups.|
+| [Martínez Fernández, Javier](https://github.com/Javitoox)  | 1-10  |  37 | loc | XX | [18](https://github.com/Full-Tortuga/decide-full-tortuga-almacenamiento/projects/1?card_filter_query=assignee%3Ajavitoox)| sds|
+| [Muñoz España, Manuel](https://github.com/manmunesp12)  | 1-10  | XX | XX | XX | [14](https://github.com/Full-Tortuga/decide-full-tortuga-almacenamiento/projects/1?card_filter_query=assignee%3Amanmunesp12)| Se ha implementado la funcionalidad que permite realizar la edición de un voto ya realizado por un usuario y se completó la tarea de la generación automática de backups.|
+| [Muñoz Heredia, Daniel](https://github.com/NoSoyDani)  | 1-10  | XX | XX | XX | [10](https://github.com/Full-Tortuga/decide-full-tortuga-almacenamiento/projects/1?card_filter_query=assignee%3Anosoydani)| Se ha implementado la funcionalidad que permite en la sección 'Votos' del panel de administración consultar todas las votaciones en tiempo real, así como, visualizar su resultado en caso de que ya se haya realizado el tally de la misma, dicha funcionalidad ha requerido la adición de una nueva consulta en la API. Por otro lado, se ha realizado un gráfico de tipo tarta que permite ver la proporción de los votos de una votación, dicha funcionalidad se encuentra en la rama 10, a espera de incluirse en la rama main. |
+| [Vilariño Mayo, Javier](https://github.com/javivm17)  | 1-10  | XX | XX | 5 | [18](https://github.com/Full-Tortuga/decide-full-tortuga-almacenamiento/projects/1?card_filter_query=assignee%3Ajavivm17) | Se ha realizado la migración de la base de datos a MongoDB, se implementó la posibilidad de generar copias de seguridad de la base datos creada y se implementó el frontend de dicha funcionalidad. Se realizó el frontend correspondiente para la posibilidad de generar una copia de seguridad.|
+| [Yugsi Yugsi, Evelyn Gisele](https://github.com/eveyugyug)  | 1-10  | XX | XX | 4 | [16](https://github.com/Full-Tortuga/decide-full-tortuga-almacenamiento/projects/1?card_filter_query=assignee%3Aeveyugyug) | Se ha realizado la migración de la base de datos a MongoDB, se implementó la posibilidad de generar copias de seguridad de la base datos creada y se implementó el frontend de dicha funcionalidad. Se realizó la parte de backend correspondiente para poder restaurar una copia de seguridad ya existente.|
+| **TOTAL**  | 1-10  | XX | XX | XX | 90| |
+### Evidencias para los indicadores
+Para poder sacar el número total de commits y de líneas de código se ha hecho uso del comando de git:
+
+`git log --all --numstat --pretty="%H" --author="author" --since=1.year | awk 'NF==3 {plus+=$1; minus+=$2} NF==1 {total++} END {printf("lines added: +%d\nlines deleted: -%d\ntotal commits: %d\n", plus, minus, total)}'
+`
+Donde el campo "author" corresponde al usuario en GitHub con el que los colaboradores han realizado cambios:
+- Castroviejo Naranjo, Daniel: dancasnar1
+- Martínez Fernández, Javier: Javitoox
+- Muñoz España, Manuel: manmunesp12
+- Vilariño Mayo, Javier: javivm17
+- Yugsi Yugsi, Evelyn Gisele: "eveyugyug" y "Evelyn Gisele Yugsi Yugsi"
+
+**Este número de commits y líneas de códigos son solamente una estimación, ya que algunos de los componentes del grupo han utilizado la técnica de pair programming, añadiendo como coautor al otro componente. El mencionado comando solamente devuelve los commits y lineas de código realizados por el autor por el que se ha filtrado.**
 
 ## Integración con otros equipos
 - [decide-full-tortuga-1](https://github.com/Full-Tortuga/decide-full-tortuga-admin): ***describir***
