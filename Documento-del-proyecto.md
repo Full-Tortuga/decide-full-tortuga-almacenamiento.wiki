@@ -7,10 +7,10 @@
 # Miembros del equipo y su implicación en una escala del 1 al 10:
 | Miembro  | Implicación |
 | ------------- | ------------- |
-| [Castroviejo Naranjo, Daniel](https://github.com/dancasnar1)  | 1-10  |
+| [Castroviejo Naranjo, Daniel](https://github.com/dancasnar1)  | 10  |
 | [Martínez Fernández, Javier](https://github.com/Javitoox)  | 10  |
-| [Muñoz España, Manuel](https://github.com/manmunesp12)  | 1-10  |
-| [Muñoz Heredia, Daniel](https://github.com/NoSoyDani)  | 1-10  |
+| [Muñoz España, Manuel](https://github.com/manmunesp12)  | 10  |
+| [Muñoz Heredia, Daniel](https://github.com/NoSoyDani)  | 10  |
 | [Vilariño Mayo, Javier](https://github.com/javivm17)  | 10  |
 | [Yugsi Yugsi, Evelyn Gisele](https://github.com/eveyugyug)  | 10  |
 
