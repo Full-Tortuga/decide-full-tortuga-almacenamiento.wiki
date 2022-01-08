@@ -8,11 +8,11 @@
 | Miembro  | Implicación |
 | ------------- | ------------- |
 | [Castroviejo Naranjo, Daniel](https://github.com/dancasnar1)  | 1-10  |
-| [Martínez Fernández, Javier](https://github.com/Javitoox)  | 1-10  |
+| [Martínez Fernández, Javier](https://github.com/Javitoox)  | 10  |
 | [Muñoz España, Manuel](https://github.com/manmunesp12)  | 1-10  |
 | [Muñoz Heredia, Daniel](https://github.com/NoSoyDani)  | 1-10  |
-| [Vilariño Mayo, Javier](https://github.com/javivm17)  | 1-10  |
-| [Yugsi Yugsi, Evelyn Gisele](https://github.com/eveyugyug)  | 1-10  |
+| [Vilariño Mayo, Javier](https://github.com/javivm17)  | 10  |
+| [Yugsi Yugsi, Evelyn Gisele](https://github.com/eveyugyug)  | 10  |
 
 # Enlaces de interés
 - Repositorio general: [Full-Tortuga](https://github.com/Full-Tortuga)
