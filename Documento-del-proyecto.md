@@ -40,6 +40,7 @@ Donde el campo "author" corresponde al usuario en GitHub con el que los colabora
 - Castroviejo Naranjo, Daniel: dancasnar1
 - Martínez Fernández, Javier: Javitoox
 - Muñoz España, Manuel: manmunesp12
+- Muñoz Heredia, Daniel: NoSoyDani
 - Vilariño Mayo, Javier: javivm17
 - Yugsi Yugsi, Evelyn Gisele: "eveyugyug" y "Evelyn Gisele Yugsi Yugsi"
 
