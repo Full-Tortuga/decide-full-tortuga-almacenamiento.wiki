@@ -38,6 +38,23 @@
 - [decide-full-tortuga-3](https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion): ***describir***
 
 ## Resumen ejecutivo
+
+Nuestro trabajo se ha centrado en mejorar la parte de almacenamiento de votos del sistema de votación creado en Decide, hemos mejorado este sistema de la siguiente forma: 
+
+1) En primer lugar hemos permitido que la edición de voto se haga de una forma más óptima ya que, en un principio machacaba el voto anterior y no trabajaba de manera directa con los votos, ahora el sistema encuentra en los votos si ese usuario ha votado y si quiere votar otra vez, eliminara el voto registrado y almacenará el nuevo.
+
+2) Hemos implementado una base de datos no relacional, en este caso MongoDB. Como consecuencia se ha eliminado la base de datos anterior que tenía el sistema por defecto que se trataba de PostgresQL.
+
+3) Hemos implementado mediante React un panel de control donde aparece la información relacionada con las votaciones y los votos, además de un apartado donde vemos una gráfica donde muestra el porcentaje estadístico de las opciones escogidas en una votación. Además, se han realizado modificaciones en el apartado del censo para poder mostrar correctamente estos datos y funcionalidades.
+
+4) Hemos implementado la generación de Backups o copias de segurad de forma manual o automática mediante la creación de un nuevo módulo en el cual se han creado los métodos correspondientes para la generación o restauración de Backups en la base de datos.
+
+Para realizar un seguimiento y control del proyecto se ha utilizado la herramienta Github donde en el tablero CANVAS se definían las tareas y se podía seguir el flujo de trabajo de cada tarea en 4 estados distintos: To do, In progress, Review y Done. Estas tareas debían tener asignadas unas etiquetas que definimos al principio del proyecto los miembros y se distinguían entre: una y otra, también debían tener asignados uno o varios miembros del proyecto que se encargarían de realizar dicha tarea. Para las tareas que se encontraban en Review se hacía una reunión grupal para verificar si esa funcionalidad estaba bien implementada y se mergeaba a la rama main. Para el desarrollo del código se ha utilizado la herramienta de Visual Studio Code. Para las pull request se necesitaban 2 revisores que confirmaran que la funcionalidad estaba correctamente implementada.
+
+Para la gestión de cambios o incidencias se creaba una Issue en Github donde se le asignaba la etiqueta fix y se seguía la plantilla creada para este tipo de situaciones para explicar con detenimiento el por qué del surgimiento de esta issue. 
+
+En cuanto a la comunicación del grupo, se han utilizado dos medios de comunicación: Whatsapp y Discord. En Whatsapp normalmente se acordaban las horas para las reuniones grupales y se avisaba de que se habían terminado funcionalidades o preguntar dudas. En Discord se revisaban las pull request, se realizaban documentos y se realizaban las reuniones.
+
 ### Descripción del sistema
 
 El equipo decide-full-tortuga-almacenamiento usó como base las [propuestas de mejora](https://github.com/EGCETSII/decide/blob/master/doc/issues.md#almacenamiento-de-votos-cifrados) expuestas en el documento publicado en el repositorio de Decide de la asignatura. A continuación se detallan las distintas funcionalidades realizadas:
