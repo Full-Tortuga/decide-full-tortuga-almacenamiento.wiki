@@ -87,9 +87,17 @@ En nuestro equipo de trabajo hemos usado 3 sistemas operativos que comentaremos 
 #### Linux
 3 miembros del equipo han usado el Sistema Operativo Linux con versión 20.04, 2 de ellos realizaron una partición de su disco duro reservada para este Sistema Operativo mientras que, el miembro restante instaló este sistema operativo en un disco duro externo. A continuación, describiremos cómo instalar los sistemas y subsistemas correspondientes:
 1. Para instalar el sistema basta con utilizar el iso correspondiente de linux e instalarlo. 
-2. Para la instalación de decide hay que seguir los pasos de la práctica 1, en este enlace: https://1984.lsi.us.es/wiki-egc/images/egc/8/8d/01-Decide-Install_2021.pdf. 
+2. Para la instalación de decide hay que seguir los pasos de la práctica 1, en este [enlace](https://1984.lsi.us.es/wiki-egc/images/egc/8/8d/01-Decide-Install_2021.pdf)
 3. Para instalar la base de datos de MongoDB hay que seguir el siguiente enlace que se encuentra en el README del proyecto: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/.
 4. Para la instalación de Node.js para usar el panel de control se accederá a la carpeta dentro del proyecto con nombre decide_panel y se usará el comando npm install para instalar todas las dependecias.
+
+#### WSL
+Existe una persona en el grupo que hace uso de la versión WSL 2.0, para hacer uso de esta herramienta se seguirán los siguientes pasos:
+Para poder instalar Linux en Windows, se deberá habilitar la característica “Subsistema de Windows para Linux”, se deberá escribir en PowerShell con permisos de administrador y ejecutar el código:
+`wsl --install`
+
+Con este comando se habilitarán todos los componentes opcionales necesarios, se descargará el kernel de Linux más reciente, se establecerá WSL2 como predeterminado y se instalará una distribución de Linux (Ubuntu) de forma automática.
+Una vez realizado esto podremos seguir los pasos anteriores referentes a Linux, a partir del paso número 2.
 #### Mac
 #### Windows
 ### Ejercicio de propuesta de cambio
