@@ -59,7 +59,7 @@ Nuestro trabajo se ha centrado en mejorar la parte de almacenamiento de votos de
 
 2) Hemos implementado una base de datos no relacional, en este caso MongoDB. Como consecuencia se ha eliminado la base de datos anterior que tenía el sistema por defecto que se trataba de PostgresQL.
 
-3) Hemos implementado mediante React un panel de control donde aparece la información relacionada con las votaciones y los votos, además de un apartado donde vemos una gráfica donde muestra el porcentaje estadístico de las opciones escogidas en una votación. Además, se han realizado modificaciones en el apartado del censo para poder mostrar correctamente estos datos y funcionalidades.
+3) Hemos implementado mediante React un panel de control donde aparece la información en tiempo real relacionada con las votaciones y los votos, además de un apartado donde vemos una gráfica donde muestra el porcentaje estadístico de las opciones escogidas en una votación. Además, se han realizado modificaciones en el apartado del censo para poder mostrar correctamente estos datos y funcionalidades adicionales.
 
 4) Hemos implementado la generación de Backups o copias de segurad de forma manual o automática mediante la creación de un nuevo módulo en el cual se han creado los métodos correspondientes para la generación o restauración de Backups en la base de datos.
 
@@ -97,7 +97,7 @@ El proceso para empezar a desarrollar esta funcionalidad será crear una issue q
 
 Una vez desarrollada la funcionalidad, se deberá de comunicar al equipo para que este proceda a revisar que la funcionalidad se ha implementado correctamente, una vez que dos integrantes hayan comprobado que todo funciona correctamente, se procederá a aceptar la pull request para que la rama que contiene la nueva funcionalidad se integre con la rama main.
 ### Entorno de desarrollo
-En nuestro equipo de trabajo hemos usado 3 sistemas operativos que comentaremos a continuación:
+En nuestro equipo de trabajo hemos usado 2 sistemas operativos que comentaremos a continuación:
 #### Linux
 3 miembros del equipo han usado el Sistema Operativo Linux con versión 20.04, 2 de ellos realizaron una partición de su disco duro reservada para este Sistema Operativo mientras que, el miembro restante instaló este sistema operativo en un disco duro externo. A continuación, describiremos cómo instalar los sistemas y subsistemas correspondientes:
 1. Para instalar el sistema basta con utilizar el iso correspondiente de linux e instalarlo. 
@@ -113,7 +113,6 @@ Para poder instalar Linux en Windows, se deberá habilitar la característica �
 Con este comando se habilitarán todos los componentes opcionales necesarios, se descargará el kernel de Linux más reciente, se establecerá WSL2 como predeterminado y se instalará una distribución de Linux (Ubuntu) de forma automática.
 Una vez realizado esto podremos seguir los pasos anteriores referentes a Linux, a partir del paso número 2.
 #### Mac
-#### Windows
 ### Ejercicio de propuesta de cambio
 Tras finalizar el apartado de Visión global del proceso de desarrollo se realizará lo siguiente:
 
@@ -143,7 +142,7 @@ A continuación se introduce un super usuario con correspondiente a la base de d
 
 A continuación se arranca el servidor mediante el comando:
 
-./manage.py runserver
+./manage.py runserver --settings=decide.test_settings
 
 Cuando el proyecto esté corriendo, paralelamente se deberá acceder a la carpeta decide_panel e instalaremos Node mediante el siguiente comando:
 
@@ -151,7 +150,7 @@ npm install
 
 Una vez instalado se deberá arrancar mediante el siguiente comando:
 
-npm start
+npm run start:local
 
 Automáticamente se nos abrirá el navegador donde accederemos al panel de control, una vez aquí nos iremos a la vista llamada Backups y veremos que se genera una copia de seguridad a la hora que indiquemos y a su lado aparecerá la hora en tiempo real. Podremos cambiar la hora en la que se generará esta copia de seguridad en el archivo Backups.js situado en la carpeta decide_panel/src/components. Creamos una variable para guardar la hora a la que el usuario desea realizar la copia de seguridad y la función para modificarla, a continuación creamos una función que pasado un parámetro modifique el valor de esta variable definida. Luego creamos un input para que introduzca la hora que desea hacer la copia de seguridad y validamos que la fecha sólo pueda ser introducida en un formato específico para evitar problemas. En el input llama a esta función y, si todo funciona correctamente modifica el valor de la variable y esa variable se introduce en la condición para activar la generación automática de la copia de seguridad si se cumple la condición completa. 
 
