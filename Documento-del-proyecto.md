@@ -103,7 +103,7 @@ En nuestro equipo de trabajo hemos usado 2 sistemas operativos que comentaremos 
 1. Para instalar el sistema basta con utilizar el iso correspondiente de linux e instalarlo. 
 2. Para la instalación de decide hay que seguir los pasos de la práctica 1, en este [enlace](https://1984.lsi.us.es/wiki-egc/images/egc/8/8d/01-Decide-Install_2021.pdf)
 3. Para instalar la base de datos de MongoDB hay que seguir el siguiente enlace que se encuentra en el README del proyecto: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/.
-4. Para la instalación de Node.js para usar el panel de control se accederá a la carpeta dentro del proyecto con nombre decide_panel y se usará el comando npm install para instalar todas las dependecias.
+4. Para la instalación de Node.js se siguió el siguiente enlace: https://nodejs.org/en/download/package-manager/. Para usar el panel de control se accederá a la carpeta dentro del proyecto con nombre decide_panel y se usará el comando npm install para instalar todas las dependecias.
 
 #### WSL
 Existe una persona en el grupo que hace uso de la versión WSL 2.0, para hacer uso de esta herramienta se seguirán los siguientes pasos:
@@ -113,6 +113,11 @@ Para poder instalar Linux en Windows, se deberá habilitar la característica �
 Con este comando se habilitarán todos los componentes opcionales necesarios, se descargará el kernel de Linux más reciente, se establecerá WSL2 como predeterminado y se instalará una distribución de Linux (Ubuntu) de forma automática.
 Una vez realizado esto podremos seguir los pasos anteriores referentes a Linux, a partir del paso número 2.
 #### Mac
+2 miembros del equipo han usado el Sistema Operativo Mac OS Monterey con versión 21.1 en Macbook Air con el chip M1. A continuación, describiremos cómo instalar los sistemas y subsistemas correspondientes:
+1. Para la instalación de decide hay que seguir los pasos de la práctica 1, en este [enlace](https://1984.lsi.us.es/wiki-egc/images/egc/8/8d/01-Decide-Install_2021.pdf), ya que sirven tanto para Linux (Ubuntu) como para Mac.
+2. Para instalar la base de datos de MongoDB hay que seguir el siguiente enlace que se encuentra en el README del proyecto: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/.
+3. Para la instalación de Node.js se siguió el siguiente enlace: https://apuntes.de/nodejs/instalacion-en-mac/#gsc.tab=0. Para usar el panel de control se accederá a la carpeta dentro del proyecto con nombre decide_panel y se usará el comando npm install para instalar todas las dependecias.
+
 ### Ejercicio de propuesta de cambio
 Tras finalizar el apartado de Visión global del proceso de desarrollo se realizará lo siguiente:
 
