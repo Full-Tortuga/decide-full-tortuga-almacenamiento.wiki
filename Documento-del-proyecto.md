@@ -35,10 +35,11 @@
 **Este número de commits y líneas de códigos son solamente una estimación, ya que algunos de los componentes del grupo han utilizado la técnica de pair programming, añadiendo como coautor al otro componente y también una componente del grupo ha usado más de un usuario que no aparece en la página de GitHub.**
 
 ## Integración con otros equipos
-- [decide-full-tortuga-1](https://github.com/Full-Tortuga/decide-full-tortuga-admin): ***describir***
-- [decide-full-tortuga-2](https://github.com/Full-Tortuga/decide-full-tortuga-visualizacion): ***describir***
-- [decide-full-tortuga-3](https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion): ***describir***
+- [decide-full-tortuga-1](https://github.com/Full-Tortuga/decide-full-tortuga-admin): se proporcionó una nueva base de datos a la cual este módulo debió adherirse.
+- [decide-full-tortuga-2](https://github.com/Full-Tortuga/decide-full-tortuga-visualizacion): este grupo implementó diferentes tipos de votación además de editar el modelo de Census. Tuvimos que adaptarnos al nuevo modelo de Census y adaptar nuestras funcionalidades y código ya que nosotros también modificamos dicho modelo. De igual forma, se integró la edición del voto para los mismos.
+- [decide-full-tortuga-3](https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion): se proporcionó una nueva base de datos a la cual este módulo debió adherirse.
 
+En el repositorio general tuvo lugar la integración de todos los módulos, donde tras la resolución de conflictos se incorporaron todas las nuevas funcionalidades implementadas por los distintos grupos. Finalmente, nuestro grupo realizó el workflow correspondiente para la implementación de la integración continua y también se integró Codacy en dicho workflow para asegurar la calidad de código.
 ## Resumen ejecutivo
 
 Nuestro trabajo se ha centrado en mejorar la parte de almacenamiento de votos del sistema de votación creado en Decide, hemos mejorado este sistema de la siguiente forma: 
@@ -95,11 +96,14 @@ En nuestro equipo de trabajo hemos usado 2 sistemas operativos que comentaremos 
 
 #### WSL
 Existe una persona en el grupo que hace uso de la versión WSL 2.0, para hacer uso de esta herramienta se seguirán los siguientes pasos:
-Para poder instalar Linux en Windows, se deberá habilitar la característica “Subsistema de Windows para Linux”, se deberá escribir en PowerShell con permisos de administrador y ejecutar el código:
+1. Para poder instalar Linux en Windows, se deberá habilitar la característica “Subsistema de Windows para Linux”, se deberá escribir en PowerShell con permisos de administrador y ejecutar el código:
 `wsl --install`
 
 Con este comando se habilitarán todos los componentes opcionales necesarios, se descargará el kernel de Linux más reciente, se establecerá WSL2 como predeterminado y se instalará una distribución de Linux (Ubuntu) de forma automática.
-Una vez realizado esto podremos seguir los pasos anteriores referentes a Linux, a partir del paso número 2.
+2. Para la instalación de Decide se debe seguir los pasos de la práctica 1, en este [enlace](https://1984.lsi.us.es/wiki-egc/images/egc/8/8d/01-Decide-Install_2021.pdf)
+3. Para la instalación de MongoDB hay que seguir los pasos de este [enlace](https://docs.microsoft.com/es-es/windows/wsl/tutorials/wsl-database).
+4. Para la instalación de Node.js hay que seguir los pasos de este [enlace](https://docs.microsoft.com/es-es/windows/dev-environment/javascript/nodejs-on-wsl). Una vez realizados estos pasos se podrá utilizar npm normalmente y podremos instalar las dependencias necesarias con `npm install`.
+
 #### Mac
 2 miembros del equipo han usado el Sistema Operativo Mac OS Monterey con versión 21.1 en Macbook Air con el chip M1. A continuación, describiremos cómo instalar los sistemas y subsistemas correspondientes:
 1. Para la instalación de decide hay que seguir los pasos de la práctica 1, en este [enlace](https://1984.lsi.us.es/wiki-egc/images/egc/8/8d/01-Decide-Install_2021.pdf), ya que sirven tanto para Linux (Ubuntu) como para Mac.
